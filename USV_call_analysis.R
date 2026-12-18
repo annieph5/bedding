@@ -65,8 +65,8 @@ p_scat <- plot_scat2(data = filtered.data.tibble, formula = call_duration ~ trea
                 colour = "grey20",
                 fill = "grey90",
                 size = 3) +
-  scale_x_discrete(breaks=c("saline", "2.5", "5", "7.5"),
-                   labels=c("SAL","2.5", "5", "7.5")) +
+  scale_x_discrete(breaks=c("NB", "LB"),
+                   labels=c("NB", "LB")) +
   theme(axis.text.y = element_text(angle = 90, hjust = .5))
 p_scat <- plot_hd_bars(p_scat,
                   col = "black",
